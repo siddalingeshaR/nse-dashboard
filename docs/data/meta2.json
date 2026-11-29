@@ -1,9 +1,10 @@
 {
-  "last_updated": "2026-11-28 22:08:54",
+  "last_updated": "2026-11-29 22:12:58",
   "total_in_universe": 1681,
-  "total_in_csv": 1678,
-  "fetched_this_run": 1678,
+  "total_in_csv": 1677,
+  "fetched_this_run": 1677,
   "failed_this_run": [
+    "ESCORTS",
     "AMIRCHAND",
     "JBCHEPHARM",
     "GUJGASLTD"
