@@ -1,10 +1,11 @@
 {
-  "last_updated": "2026-12-04 22:24:27",
+  "last_updated": "2026-12-05 22:15:16",
   "total_in_universe": 1681,
-  "total_in_csv": 1678,
-  "fetched_this_run": 1678,
+  "total_in_csv": 1677,
+  "fetched_this_run": 1677,
   "failed_this_run": [
     "AMIRCHAND",
+    "ELCIDIN",
     "JBCHEPHARM",
     "GUJGASLTD"
   ]
